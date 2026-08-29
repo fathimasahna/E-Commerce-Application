@@ -1,12 +1,6 @@
 # E-Commerce-Application
 Full-stack responsive e-commerce application built with React and Django REST Framework, featuring customer management, products, shops, orders, authentication, reviews, and complaints.
 
-# E-Commerce Backend
-
-A Django REST Framework backend for a full-stack e-commerce application. 
-The backend provides RESTful APIs for managing customers, products, shops, 
-orders, authentication, complaints, and product reviews.
-
 ## 🚀 Features
 
 - Customer registration and management
@@ -28,9 +22,28 @@ orders, authentication, complaints, and product reviews.
 - REST API
 - Git & GitHub
 
+- ## 🛠️ Technologies Used
+
+### Frontend
+- React
+- Vite
+- CSS
+- Responsive Web Design
+
+### Backend
+- Python
+- Django
+- Django REST Framework
+- SQLite
+
+### Tools
+- Git
+- GitHub
+- Axios
+- Postman
+
 ## 📁 Project Structure
 
-```text
 ecommerce-backend/
 │
 ├── manage.py
