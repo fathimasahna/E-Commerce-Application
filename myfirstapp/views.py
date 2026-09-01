@@ -283,24 +283,29 @@ def complaintGet(request):
     ]
     return JsonResponse(data_list, safe=False,)      
 
-
 @csrf_exempt
 @require_http_methods(["POST"])
 def CustomerInsert(request):
-    data=json.loads(request.body)
-    customer=CustomerTable.objects.create(
-        name=data['name'],
-        phoneNo=data['phoneNo'],
-        email=data['email'],
-        address=data['address']
-    )    
-    login=Login.objects.create(
-        username=data['email'],
-        password=data['phoneNo'],
-        Category="customer"  
-    )
-    
-    return JsonResponse({"message":"customer added" })
+    try:
+        data = json.loads(request.body)
+
+        customer = CustomerTable.objects.create(
+            name=data['name'],
+            phoneNo=data['phoneNo'],
+            email=data['email'],
+            address=data['address']
+        )
+
+        login = Login.objects.create(
+            username=data['email'],
+            password=data['phoneNo'],
+            Category="customer"
+        )
+
+        return JsonResponse({"message": "customer added"})
+
+    except Exception as e:
+        return JsonResponse({"error": str(e)}, status=500)
 
 
 
