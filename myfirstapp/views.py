@@ -314,8 +314,8 @@ def CustomerGet(request):
     data = CustomerTable.objects.all()   # Get all products from the database
     data_list = [
         {
-            "id": item.id,
-            "name": item.name,
+            "id": item.customerId,   
+           "name": item.name,
            "phoneNo": item.phoneNo,
            "email":item.email,
            "address":item.address
